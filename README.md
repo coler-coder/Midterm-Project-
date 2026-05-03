@@ -1,0 +1,1 @@
+This project is a simple GUI-based student grade calculator built with Tkinter. It allows users to enter three test scores, calculates the average using a loop, and assigns a letter grade based on standard grading ranges (A–F). The app also includes error handling for invalid inputs and a clear button to reset all fields, displaying the final results directly in the window.
